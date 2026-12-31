@@ -10,7 +10,7 @@ import { withUserConfig } from "../utils/config-overlay.ts";
  * 类型见 src/types/config.ts。
  */
 export const siteConfig: SiteConfig = withUserConfig("site", {
-	site: "https://shirone.mysqil.com/",
+	site: "https://Kafuu-Chino-desu.github.io/",
 	base: "/",
 	title: "Chino's Blog",
 	subtitle: "nya",
@@ -70,7 +70,7 @@ export const siteConfig: SiteConfig = withUserConfig("site", {
 		homeText: {
 			// 仅在首页 Banner 中显示，标题与副标题会上下居中排列。
 			enable: true,
-			title: "一隅",
+			title: "\\",
 			subtitle: [
 				"Do not go gentle into that good night",
 			],
