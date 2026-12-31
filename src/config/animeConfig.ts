@@ -46,9 +46,9 @@ export const animeConfig: AnimeConfig = withUserConfig("anime", {
 
 	/** 主数据源选择 */
 	source: {
-		kind: "local",
-		// provider: "bangumi",
-		// file: "bangumi.json",
+		kind: "snapshot",
+		provider: "bilibili",
+		// file: "bilibili.json",
 		// fetchOnDev: true,
 	},
 
@@ -88,7 +88,7 @@ export const animeConfig: AnimeConfig = withUserConfig("anime", {
 	snapshot: {
 		directory: "src/data/anime-snapshots",
 		staleAfterDays: 30,
-		keepLastValid: true,
+		keepLastValid: false,
 	},
 });
 

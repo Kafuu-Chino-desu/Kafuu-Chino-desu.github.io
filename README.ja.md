@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./public/logo/icon.webp" width="88" height="88" alt="Shirone ロゴ" />
+<img src="./public/logo/icon.png" width="88" height="88" alt="Shirone ロゴ" />
 
 # Shirone
 

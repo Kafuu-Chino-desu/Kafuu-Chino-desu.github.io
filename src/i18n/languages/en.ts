@@ -13,9 +13,8 @@ export const en: Translation = {
 	[Key.clear]: "Clear",
 
 	[Key.friends]: "Friends",
-	[Key.friendsNoResults]: "No friends matched your filters",
-	[Key.friendsBanner]:
-		"Link exchange is welcome — see the About page for how to apply.",
+	[Key.friendsNoResults]: "No friends yet",
+	[Key.friendsBanner]: "",
 	[Key.friendsCount]: "friend",
 	[Key.friendsCounts]: "friends",
 

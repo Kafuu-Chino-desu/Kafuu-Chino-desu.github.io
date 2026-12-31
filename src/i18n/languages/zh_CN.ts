@@ -13,8 +13,8 @@ export const zh_CN: Translation = {
 	[Key.clear]: "清除",
 
 	[Key.friends]: "友链",
-	[Key.friendsNoResults]: "没有符合条件的友链",
-	[Key.friendsBanner]: "欢迎交换友链，申请方式见「关于」页。",
+	[Key.friendsNoResults]: "还没有友链",
+	[Key.friendsBanner]: "",
 	[Key.friendsCount]: "个友链",
 	[Key.friendsCounts]: "个友链",
 

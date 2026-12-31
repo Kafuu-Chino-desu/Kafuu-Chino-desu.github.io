@@ -13,7 +13,7 @@ export const articleConfig: ArticleConfig = withUserConfig("article", {
 	},
 	discovery: {
 		// 总开关关闭后不计算、不渲染文章尾部的延伸阅读区域。
-		enable: true,
+		enable: false,
 		related: {
 			// 只展示至少共享一个标签或分类的文章。
 			enable: true,
@@ -27,7 +27,7 @@ export const articleConfig: ArticleConfig = withUserConfig("article", {
 	},
 	share: {
 		// 关闭后不渲染文章尾部的分享区块，不引入客户端水合。
-		enable: true,
+		enable: false,
 		// 生成海报时是否默认包含文章封面（封面不可用时自动降级为无封面排版）。
 		includeCover: true,
 	},
